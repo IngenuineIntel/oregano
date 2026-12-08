@@ -38,5 +38,4 @@ THIS PROGRAM COMES WITH ABSOLUTELY NO WARRANTY TO THE EXTENT ALLOWED BY
 APPLICABLE STATE AND FEDERAL LAW, etc.
 ---
 
-See the MIT license for more details. Basically if you decide to be a dumbass I'm
-not affected.
+See the MIT license for more details.
